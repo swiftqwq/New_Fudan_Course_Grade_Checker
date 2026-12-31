@@ -1,9 +1,6 @@
 name: Fudan Grades Monitor
 
 on:
-  schedule:
-    # Runs every hour at :17 (avoiding top/bottom of the hour congestion)
-    - cron: '17 * * * *'
   workflow_dispatch: # Allows manual triggering of the workflow
 
 jobs:
